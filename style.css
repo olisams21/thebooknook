@@ -1,5 +1,53 @@
 body {
 background-color: #f8f3eb;
+font-family: Georgia, serif;
+color: #493b38;
+margin: 0; 
+padding: 0;
+}
+
+header {
+background-color: #eee3dc;
+text-align: center;
+padding: 40px 20px;
+}
+
+header h1 {
+font-size: 45px;
+color: #784b59;
+margin-bottom: 10px;
+}
+
+header p {
+font-size: 19px;
+color: #806b65;
+}
+
+main {
+text-align: center;
+padding: 70px 20px;
+}
+
+main h2 {
+font-size: 32px;
+color: #784b59;
+}
+
+main p {
+font-size: 18px;
+line-height: 1.6;
+}
+
+/* Button */
+
+button {
+background-color: #9b6576;
+color: white;
+border: none;
+padding: 15px 30px;
+border-radius: 25px;
+font-size: 17px;
+cursor: pointer;
 }
 
 
