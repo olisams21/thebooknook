@@ -74,5 +74,24 @@ margin: 30px 15px;
 padding: 35px 20px;
 }
 }
+.navbar {
+display: flex;
+justify-content: center;
+gap: 45px;
+padding: 22px;
+background-color: #f2e6e3;
+}
+
+.navbar a {
+text-decoration: none;
+color: #9b6576;
+font-size: 17px;
+font-family: Arial, sans-serif;
+}
+
+.navbar a:hover {
+color: #c47d91;
+}
+
 
 
