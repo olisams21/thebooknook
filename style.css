@@ -90,6 +90,70 @@ font-family: Arial, sans-serif;
 }
 
 .navbar a:hover {
+
+  .discover {
+text-align: center;
+padding: 65px 25px;
+max-width: 1000px;
+margin: auto;
+}
+
+.section-label {
+color: #B97862;
+letter-spacing: 3px;
+font-size: 12px;
+font-family: Arial, sans-serif;
+}
+
+.discover h2 {
+color: #765447;
+font-size: 34px;
+margin-bottom: 12px;
+}
+
+.discover > p:not(.section-label) {
+color: #8B7566;
+line-height: 1.7;
+}
+
+.genre-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 22px;
+margin-top: 35px;
+}
+
+.genre-card {
+background-color: #F1E2D5;
+padding: 30px 20px;
+border-radius: 15px;
+transition: 0.3s;
+border: 1px solid #E5D1C1;
+}
+
+.genre-card:hover {
+transform: translateY(-6px);
+background-color: #EAD8C8;
+box-shadow: 0 8px 20px rgba(91,70,54,0.10);
+}
+
+.genre-card h3 {
+color: #765447;
+font-size: 22px;
+}
+
+.genre-card p {
+color: #8B7566;
+font-size: 15px;
+}
+
+@media (max-width: 600px) {
+.genre-grid {
+grid-template-columns: 1fr;
+}
+}
+
+
 color: #B97862;
 }
 
