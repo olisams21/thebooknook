@@ -1,51 +1,86 @@
+* {
+box-sizing: border-box;
+}
+
 body {
-background-color: D2B48C;
+background-color: #f8f5ed;
 font-family: Georgia, serif;
-color: #493b38;
-margin: 0; 
+color: #414c3d;
+margin: 0;
 padding: 0;
 }
 
+/* HEADER */
+
 header {
-background-color: #eee3dc;
+background-color: #e8eee3;
 text-align: center;
-padding: 40px 20px;
+padding: 55px 20px;
 }
 
 header h1 {
-font-size: 45px;
-color: #784b59;
+font-size: 48px;
+color: #52664d;
 margin-bottom: 10px;
 }
 
 header p {
 font-size: 19px;
-color: #806b65;
+color: #788571;
 }
+
+/* MAIN CONTENT */
 
 main {
 text-align: center;
-padding: 70px 20px;
+max-width: 850px;
+margin: 65px auto;
+padding: 55px 30px;
+background-color: white;
+border-radius: 20px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.05);
 }
 
 main h2 {
-font-size: 32px;
-color: #784b59;
+font-size: 34px;
+color: #52664d;
 }
 
 main p {
 font-size: 18px;
-line-height: 1.6;
+line-height: 1.7;
 }
 
+/* BUTTON */
+
 button {
-background-color: #9b6576;
+background-color: #71866a;
 color: white;
 border: none;
-padding: 15px 30px;
-border-radius: 25px;
+padding: 16px 32px;
+border-radius: 30px;
 font-size: 17px;
+font-family: Arial, sans-serif;
 cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+background-color: #52664d;
+transform: translateY(-3px);
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 600px) {
+header h1 {
+font-size: 36px;
+}
+
+main {
+margin: 30px 15px;
+padding: 35px 20px;
+}
 }
 
 
