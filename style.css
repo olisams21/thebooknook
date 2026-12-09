@@ -3,28 +3,28 @@ box-sizing: border-box;
 }
 
 body {
-background-color: #f8f5ed;
+background-color: #FAF6F0;
 font-family: Georgia, serif;
-color: #414c3d;
+color: #5B4636;
 margin: 0;
 padding: 0;
 }
 
 header {
-background-color: #e8eee3;
+background-color: #F1E2D5;
 text-align: center;
 padding: 55px 20px;
 }
 
 header h1 {
 font-size: 48px;
-color: #52664d;
+color: #765447;
 margin-bottom: 10px;
 }
 
 header p {
 font-size: 19px;
-color: #788571;
+color: #8B7566;
 }
 
 main {
@@ -39,7 +39,7 @@ box-shadow: 0 5px 20px rgba(0,0,0,0.05);
 
 main h2 {
 font-size: 34px;
-color: #52664d;
+color: #765447;
 }
 
 main p {
@@ -48,7 +48,7 @@ line-height: 1.7;
 }
 
 button {
-background-color: #71866a;
+background-color: #B97862;
 color: white;
 border: none;
 padding: 16px 32px;
@@ -60,7 +60,7 @@ transition: 0.3s;
 }
 
 button:hover {
-background-color: #52664d;
+background-color: #765447;
 transform: translateY(-3px);
 }
 
@@ -79,18 +79,18 @@ display: flex;
 justify-content: center;
 gap: 45px;
 padding: 22px;
-background-color: #f2e6e3;
+background-color: #EAD8C8;
 }
 
 .navbar a {
 text-decoration: none;
-color: #9b6576;
+color: #765447;
 font-size: 17px;
 font-family: Arial, sans-serif;
 }
 
 .navbar a:hover {
-color: #c47d91;
+color: #B97862;
 }
 
 
