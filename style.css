@@ -10,8 +10,6 @@ margin: 0;
 padding: 0;
 }
 
-/* HEADER */
-
 header {
 background-color: #e8eee3;
 text-align: center;
@@ -28,8 +26,6 @@ header p {
 font-size: 19px;
 color: #788571;
 }
-
-/* MAIN CONTENT */
 
 main {
 text-align: center;
@@ -51,8 +47,6 @@ font-size: 18px;
 line-height: 1.7;
 }
 
-/* BUTTON */
-
 button {
 background-color: #71866a;
 color: white;
@@ -69,8 +63,6 @@ button:hover {
 background-color: #52664d;
 transform: translateY(-3px);
 }
-
-/* MOBILE DESIGN */
 
 @media (max-width: 600px) {
 header h1 {
