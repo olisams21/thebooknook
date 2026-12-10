@@ -247,6 +247,57 @@ font-size: 26px;
 .login-box input {
 width: 100%;
 }
+  .featured-books {
+margin-top: 70px;
+padding: 40px 20px;
+text-align: center;
+}
+
+.book-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 30px;
+margin-top: 35px;
+}
+
+.book-card {
+background-color: #F1E2D5;
+padding: 20px;
+border-radius: 15px;
+border: 1px solid #E5D1C1;
+transition: 0.3s;
+}
+
+.book-card:hover {
+transform: translateY(-6px);
+box-shadow: 0 8px 20px rgba(91, 70, 54, 0.10);
+}
+
+.book-card img {
+width: 100%;
+max-width: 160px;
+height: 230px;
+object-fit: cover;
+border-radius: 6px;
+}
+
+.book-card h3 {
+color: #765447;
+font-size: 18px;
+margin-top: 15px;
+}
+
+.book-card p {
+color: #8B7566;
+font-size: 14px;
+}
+
+.book-card span {
+color: #B97862;
+font-size: 13px;
+}
+
+
 }
 
 
