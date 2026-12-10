@@ -90,6 +90,9 @@ font-family: Arial, sans-serif;
 }
 
 .navbar a:hover {
+  color: #B97862;
+  transition: 0.3s;
+}
 
   .discover {
 text-align: center;
@@ -151,10 +154,6 @@ font-size: 15px;
 .genre-grid {
 grid-template-columns: 1fr;
 }
-}
-
-
-color: #B97862;
 }
 
 
