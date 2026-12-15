@@ -171,10 +171,9 @@ readingList.appendChild(bookItem);
 });
 }
 
-bookCards.forEach(function(card) {
-const addButton = card.querySelector(".add-to-list");
-
-addButton.addEventListener("click", function() {
+document.querySelectorAll(".add-to-list").forEach(function(button) {
+button.addEventListener("click", function() {
+const card = button.closest(".book-card");
 const title = card.querySelector("h3").textContent;
 const author = card.querySelector("p").textContent;
 
@@ -192,12 +191,9 @@ savedBooks.push({ title: title, author: author });
 localStorage.setItem("myReadingList", JSON.stringify(savedBooks));
 
 displayReadingList();
+
 alert(title + " has been added to your reading list!");
 });
 });
 
 displayReadingList();
-
-
-
-
