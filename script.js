@@ -101,5 +101,35 @@ book.title + "</strong> by " + book.author +
 "! Happy reading and enjoy!";
 });
 
+const loginEmail = document.getElementById("loginEmail");
+const loginPassword = document.getElementById("loginPassword");
+const loginSubmit = document.getElementById("loginSubmit");
+const signUpLink = document.getElementById("signUpLink");
+const loginMessage = document.getElementById("loginMessage");
+
+loginSubmit.addEventListener("click", function() {
+const email = loginEmail.value.trim();
+const password = loginPassword.value;
+
+if (email === "" || password === "") {
+loginMessage.textContent = "Please enter your email and password.";
+} else if (!email.includes("@")) {
+loginMessage.textContent = "Please enter a valid email address.";
+} else {
+loginMessage.textContent = "Demo login successful! Welcome to The Book Nook!";
+}
+});
+
+signUpLink.addEventListener("click", function(event) {
+event.preventDefault();
+loginMessage.textContent = "Sign-up is coming soon!";
+});
+
+document.querySelectorAll(".social-login").forEach(function(button) {
+button.addEventListener("click", function() {
+loginMessage.textContent = "Social sign-in is not connected yet.";
+});
+});
+
 
 
