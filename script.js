@@ -137,5 +137,67 @@ loginSubmit.textContent = "Create Account";
 accountPrompt.textContent = "Create your free Book Nook account!";
 loginMessage.textContent = "Enter your email and choose a password.";
 });
+let savedBooks = JSON.parse(localStorage.getItem("myReadingList")) || [];
+
+const bookCards = document.querySelectorAll(".book-card");
+const readingList = document.getElementById("readingList");
+
+function displayReadingList() {
+readingList.innerHTML = "";
+
+if (savedBooks.length === 0) {
+readingList.innerHTML = "<p>You haven't added any books yet!</p>";
+return;
+}
+
+savedBooks.forEach(function(book, index) {
+const bookItem = document.createElement("div");
+bookItem.className = "saved-book";
+
+const bookName = document.createElement("span");
+bookName.textContent = book.title + " by " + book.author;
+
+const removeButton = document.createElement("button");
+removeButton.textContent = "Remove";
+removeButton.addEventListener("click", function() {
+savedBooks.splice(index, 1);
+localStorage.setItem("myReadingList", JSON.stringify(savedBooks));
+displayReadingList();
+});
+
+bookItem.appendChild(bookName);
+bookItem.appendChild(removeButton);
+readingList.appendChild(bookItem);
+});
+}
+
+bookCards.forEach(function(card) {
+const addButton = card.querySelector(".add-to-list");
+
+addButton.addEventListener("click", function() {
+const title = card.querySelector("h3").textContent;
+const author = card.querySelector("p").textContent;
+
+const alreadySaved = savedBooks.some(function(book) {
+return book.title === title;
+});
+
+if (alreadySaved) {
+alert("This book is already in your reading list!");
+return;
+}
+
+savedBooks.push({ title: title, author: author });
+
+localStorage.setItem("myReadingList", JSON.stringify(savedBooks));
+
+displayReadingList();
+alert(title + " has been added to your reading list!");
+});
+});
+
+displayReadingList();
+
+
 
 
