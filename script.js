@@ -176,27 +176,3 @@ bookItem.appendChild(removeButton);
 readingList.appendChild(bookItem);
 });
 }
-function addToReadingList(button) {
-const card = button.closest(".book-card");
-const title = card.querySelector("h3").textContent;
-const author = card.querySelector("p").textContent;
-
-const alreadySaved = savedBooks.some(function(book) {
-return book.title === title;
-});
-
-if (alreadySaved) {
-alert("This book is already in your reading list!");
-return;
-}
-
-savedBooks.push({ title: title, author: author });
-
-localStorage.setItem("myReadingList", JSON.stringify(savedBooks));
-
-displayReadingList();
-
-alert(title + " has been added to your reading list!");
-}
-
-displayReadingList();
