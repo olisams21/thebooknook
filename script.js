@@ -210,7 +210,6 @@ readingList.appendChild(card);
 });
 }
 
-// Listen for clicks on the book collection
 document.querySelector(".book-grid").addEventListener("click", function(event) {
 if (!event.target.matches(".add-to-list")) {
 return;
