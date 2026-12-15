@@ -106,6 +106,9 @@ const loginPassword = document.getElementById("loginPassword");
 const loginSubmit = document.getElementById("loginSubmit");
 const signUpLink = document.getElementById("signUpLink");
 const loginMessage = document.getElementById("loginMessage");
+const accountPrompt = document.getElementById("accountPrompt");
+
+let isSignUpMode = false;
 
 loginSubmit.addEventListener("click", function() {
 const email = loginEmail.value.trim();
@@ -115,21 +118,24 @@ if (email === "" || password === "") {
 loginMessage.textContent = "Please enter your email and password.";
 } else if (!email.includes("@")) {
 loginMessage.textContent = "Please enter a valid email address.";
+} else if (password.length < 6) {
+loginMessage.textContent = "Your password must be at least 6 characters.";
+} else if (isSignUpMode) {
+loginMessage.textContent = "Your demo account has been created! Welcome to The Book Nook!";
+isSignUpMode = false;
+loginSubmit.textContent = "Log In";
+accountPrompt.innerHTML = `Already have an account? <a href="#" id="signUpLink">Sign Up</a>`;
 } else {
-loginMessage.textContent = "Demo login successful! Welcome to The Book Nook!";
+loginMessage.textContent = "Welcome back to The Book Nook! You are now logged in.";
 }
 });
 
 signUpLink.addEventListener("click", function(event) {
 event.preventDefault();
-loginMessage.textContent = "Sign-up is coming soon!";
+isSignUpMode = true;
+loginSubmit.textContent = "Create Account";
+accountPrompt.textContent = "Create your free Book Nook account!";
+loginMessage.textContent = "Enter your email and choose a password.";
 });
-
-document.querySelectorAll(".social-login").forEach(function(button) {
-button.addEventListener("click", function() {
-loginMessage.textContent = "Social sign-in is not connected yet.";
-});
-});
-
 
 
