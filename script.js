@@ -170,7 +170,7 @@ bookItem.appendChild(removeButton);
 readingList.appendChild(bookItem);
 });
 }
-
+alert("Reading list code has loaded!");
 document.querySelectorAll(".add-to-list").forEach(function(button) {
 button.addEventListener("click", function() {
 
