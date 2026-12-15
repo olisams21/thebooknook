@@ -176,3 +176,66 @@ bookItem.appendChild(removeButton);
 readingList.appendChild(bookItem);
 });
 }
+let savedBooks = JSON.parse(localStorage.getItem("myReadingList")) || [];
+
+const readingList = document.getElementById("readingList");
+
+function displayReadingList() {
+readingList.innerHTML = "";
+
+if (savedBooks.length === 0) {
+readingList.innerHTML = "<p>You haven't added any books yet!</p>";
+return;
+}
+
+savedBooks.forEach(function(book, index) {
+const card = document.createElement("div");
+card.className = "saved-book";
+
+const title = document.createElement("p");
+title.textContent = book.title + " by " + book.author;
+
+const removeButton = document.createElement("button");
+removeButton.textContent = "Remove";
+
+removeButton.addEventListener("click", function() {
+savedBooks.splice(index, 1);
+localStorage.setItem("myReadingList", JSON.stringify(savedBooks));
+displayReadingList();
+});
+
+card.appendChild(title);
+card.appendChild(removeButton);
+readingList.appendChild(card);
+});
+}
+
+// Listen for clicks on the book collection
+document.querySelector(".book-grid").addEventListener("click", function(event) {
+if (!event.target.matches(".add-to-list")) {
+return;
+}
+
+const bookCard = event.target.closest(".book-card");
+const title = bookCard.querySelector("h3").textContent;
+const author = bookCard.querySelector("p").textContent;
+
+const alreadySaved = savedBooks.some(function(book) {
+return book.title === title;
+});
+
+if (alreadySaved) {
+alert("This book is already in your reading list!");
+return;
+}
+
+savedBooks.push({ title: title, author: author });
+
+localStorage.setItem("myReadingList", JSON.stringify(savedBooks));
+
+displayReadingList();
+
+alert(title + " has been added to your reading list!");
+});
+
+displayReadingList();
