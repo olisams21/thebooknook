@@ -86,7 +86,7 @@ const book = bookRecommendations[genre];
 quizResult.innerHTML =
 "Your recommended book is <strong>" +
 book.title + "</strong> by " + book.author +
-"! Happy reading!";
+"! Happy reading and enjoy!";
 });
 
 
