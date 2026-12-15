@@ -135,7 +135,7 @@ if (event.target.id === "signUpLink") {
 event.preventDefault();
 isSignUpMode = true;
 loginSubmit.textContent = "Create Account";
-accountPrompt.textContent = "Create your free Book Nook account!";
+accountPrompt.innerHTML = "Create your free Book Nook account!";
 loginMessage.textContent = "Enter your email and choose a password.";
 }
 
