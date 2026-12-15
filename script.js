@@ -171,6 +171,7 @@ readingList.appendChild(bookItem);
 });
 }
 
+alert(document.querySelectorAll(".add-to-list").length);
 document.querySelectorAll(".add-to-list").forEach(function(button) {
 button.addEventListener("click", function() {
 const card = button.closest(".book-card");
