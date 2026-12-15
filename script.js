@@ -176,9 +176,7 @@ bookItem.appendChild(removeButton);
 readingList.appendChild(bookItem);
 });
 }
-
-document.querySelectorAll(".add-to-list").forEach(function(button) {
-button.addEventListener("click", function() {
+function addToReadingList(button) {
 const card = button.closest(".book-card");
 const title = card.querySelector("h3").textContent;
 const author = card.querySelector("p").textContent;
@@ -199,7 +197,6 @@ localStorage.setItem("myReadingList", JSON.stringify(savedBooks));
 displayReadingList();
 
 alert(title + " has been added to your reading list!");
-});
-});
+}
 
 displayReadingList();
