@@ -42,3 +42,52 @@ typeWords();
 
 typeWords();
 
+const quizButton = document.getElementById("quizButton");
+const quizResult = document.getElementById("quizResult");
+
+const bookRecommendations = {
+"Romance": {
+title: "Pride and Prejudice",
+author: "Jane Austen"
+},
+"Fantasy": {
+title: "The Hobbit",
+author: "J.R.R. Tolkien"
+},
+"Mystery": {
+title: "The Hound of the Baskervilles",
+author: "Arthur Conan Doyle"
+},
+"Thriller": {
+title: "Rebecca",
+author: "Daphne du Maurier"
+},
+"Contemporary classic": {
+title: "The Great Gatsby",
+author: "F. Scott Fitzgerald"
+},
+"Science Fiction": {
+title: "1984",
+author: "George Orwell"
+}
+};
+
+quizButton.addEventListener("click", function() {
+const mood = document.getElementById("mood").value;
+const genre = document.getElementById("genre").value;
+
+if (mood === "" || genre === "") {
+quizResult.textContent = "Please choose both a mood and a genre!";
+return;
+}
+
+const book = bookRecommendations[genre];
+
+quizResult.innerHTML =
+"Your recommended book is <strong>" +
+book.title + "</strong> by " + book.author +
+"! Happy reading!";
+});
+
+
+
