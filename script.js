@@ -48,27 +48,39 @@ const quizResult = document.getElementById("quizResult");
 const bookRecommendations = {
 "Romance": {
 title: "Pride and Prejudice",
-author: "Jane Austen"
+author: "Jane Austen",
+mood: "romantic",
+description: "A charming story of love, relationships and misunderstandings."
 },
 "Fantasy": {
 title: "The Hobbit",
-author: "J.R.R. Tolkien"
+author: "J.R.R. Tolkien",
+mood: "adventurous",
+description: "An exciting fantasy adventure full of magical creatures and unexpected journeys."
 },
 "Mystery": {
 title: "The Hound of the Baskervilles",
-author: "Arthur Conan Doyle"
+author: "Arthur Conan Doyle",
+mood: "mysterious",
+description: "A gripping detective mystery filled with clues and secrets."
 },
 "Thriller": {
 title: "Rebecca",
-author: "Daphne du Maurier"
+author: "Daphne du Maurier",
+mood: "mysterious",
+description: "A suspenseful gothic story filled with secrets and psychological tension."
 },
 "Contemporary classic": {
 title: "The Great Gatsby",
-author: "F. Scott Fitzgerald"
+author: "F. Scott Fitzgerald",
+mood: "thoughtful",
+description: "A thought-provoking story about love, wealth and ambition."
 },
 "Science Fiction": {
 title: "1984",
-author: "George Orwell"
+author: "George Orwell",
+mood: "thoughtful",
+description: "A powerful dystopian novel exploring control, freedom and society."
 }
 };
 
