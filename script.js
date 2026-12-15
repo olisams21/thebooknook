@@ -138,47 +138,8 @@ loginSubmit.textContent = "Create Account";
 accountPrompt.innerHTML = "Create your free Book Nook account!";
 loginMessage.textContent = "Enter your email and choose a password.";
 }
-
-});
-let savedBooks = [];
-
-try {
-savedBooks = JSON.parse(localStorage.getItem("myReadingList")) || [];
-} catch (error) {
-savedBooks = [];
-}
-
-const readingList = document.getElementById("readingList");
-
-function displayReadingList() {
-readingList.innerHTML = "";
-
-if (savedBooks.length === 0) {
-readingList.textContent = "You haven't added any books yet!";
-return;
-}
-
-savedBooks.forEach(function(book, index) {
-const bookItem = document.createElement("div");
-bookItem.className = "saved-book";
-
-const bookName = document.createElement("span");
-bookName.textContent = book.title + " by " + book.author;
-
-const removeButton = document.createElement("button");
-removeButton.textContent = "Remove";
-
-removeButton.addEventListener("click", function() {
-savedBooks.splice(index, 1);
-localStorage.setItem("myReadingList", JSON.stringify(savedBooks));
-displayReadingList();
 });
 
-bookItem.appendChild(bookName);
-bookItem.appendChild(removeButton);
-readingList.appendChild(bookItem);
-});
-}
 let savedBooks = JSON.parse(localStorage.getItem("myReadingList")) || [];
 
 const readingList = document.getElementById("readingList");
