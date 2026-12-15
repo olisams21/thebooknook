@@ -139,14 +139,13 @@ loginMessage.textContent = "Enter your email and choose a password.";
 });
 let savedBooks = JSON.parse(localStorage.getItem("myReadingList")) || [];
 
-const bookCards = document.querySelectorAll(".book-card");
 const readingList = document.getElementById("readingList");
 
 function displayReadingList() {
 readingList.innerHTML = "";
 
 if (savedBooks.length === 0) {
-readingList.innerHTML = "<p>You haven't added any books yet!</p>";
+readingList.textContent = "You haven't added any books yet!";
 return;
 }
 
@@ -159,6 +158,7 @@ bookName.textContent = book.title + " by " + book.author;
 
 const removeButton = document.createElement("button");
 removeButton.textContent = "Remove";
+
 removeButton.addEventListener("click", function() {
 savedBooks.splice(index, 1);
 localStorage.setItem("myReadingList", JSON.stringify(savedBooks));
@@ -170,10 +170,9 @@ bookItem.appendChild(removeButton);
 readingList.appendChild(bookItem);
 });
 }
-alert("Reading list code has loaded!");
+
 document.querySelectorAll(".add-to-list").forEach(function(button) {
 button.addEventListener("click", function() {
-
 const card = button.closest(".book-card");
 const title = card.querySelector("h3").textContent;
 const author = card.querySelector("p").textContent;
@@ -194,7 +193,6 @@ localStorage.setItem("myReadingList", JSON.stringify(savedBooks));
 displayReadingList();
 
 alert(title + " has been added to your reading list!");
-
 });
 });
 
