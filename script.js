@@ -130,12 +130,15 @@ loginMessage.textContent = "Welcome back to The Book Nook! You are now logged in
 }
 });
 
-signUpLink.addEventListener("click", function(event) {
+accountPrompt.addEventListener("click", function(event) {
+if (event.target.id === "signUpLink") {
 event.preventDefault();
 isSignUpMode = true;
 loginSubmit.textContent = "Create Account";
 accountPrompt.textContent = "Create your free Book Nook account!";
 loginMessage.textContent = "Enter your email and choose a password.";
+}
+
 });
 let savedBooks = [];
 
