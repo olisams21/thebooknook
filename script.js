@@ -137,7 +137,13 @@ loginSubmit.textContent = "Create Account";
 accountPrompt.textContent = "Create your free Book Nook account!";
 loginMessage.textContent = "Enter your email and choose a password.";
 });
-let savedBooks = JSON.parse(localStorage.getItem("myReadingList")) || [];
+let savedBooks = [];
+
+try {
+savedBooks = JSON.parse(localStorage.getItem("myReadingList")) || [];
+} catch (error) {
+savedBooks = [];
+}
 
 const readingList = document.getElementById("readingList");
 
@@ -171,7 +177,6 @@ readingList.appendChild(bookItem);
 });
 }
 
-alert(document.querySelectorAll(".add-to-list").length);
 document.querySelectorAll(".add-to-list").forEach(function(button) {
 button.addEventListener("click", function() {
 const card = button.closest(".book-card");
