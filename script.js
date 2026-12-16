@@ -252,7 +252,7 @@ let savedBooks = [];
 try {
 savedBooks =
 JSON.parse(localStorage.getItem("myReadingList")) || [];
-
+  
 if (!Array.isArray(savedBooks)) {
 savedBooks = [];
 }
